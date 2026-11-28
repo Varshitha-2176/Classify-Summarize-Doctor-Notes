@@ -186,7 +186,7 @@ Varshitha
 
 **Project:** Mini Project – AI & Machine Learning
 
-**GitHub:** Varshitha-2176
+**GitHub:** [Varshitha-2176](https://github.com/Varshitha-2176/Classify-Summarize-Doctor-Notes/blob/main/README.md)
 
 📄 **License**
 
