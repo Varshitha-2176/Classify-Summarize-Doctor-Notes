@@ -152,7 +152,7 @@ http://localhost:8501
 📸 **Project Screenshots**
 
 **1. Main Application Interface**
-<img width="1920" height="1080" alt="Screenshot 2026-04-05 220707" src="https://github.com/user-attachments/assets/de243c39-21bb-49e8-aa10-41fd5f773655" />
+[📌 View Main Application Output](<img width="1920" height="1080" alt="Screenshot 2026-04-05 220707" src="https://github.com/user-attachments/assets/de243c39-21bb-49e8-aa10-41fd5f773655" />)
 
 **2. Doctor Notes Classification**
 <img width="1920" height="1080" alt="Screenshot 2026-04-05 220751" src="https://github.com/user-attachments/assets/82349681-2432-475e-8877-31713673f96d" />
