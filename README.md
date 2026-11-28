@@ -186,7 +186,7 @@ Varshitha
 
 **Project:** Mini Project – AI & Machine Learning
 
-**GitHub:** Add your GitHub profile link here.
+**GitHub:** Varshitha-2176
 
 📄 **License**
 
