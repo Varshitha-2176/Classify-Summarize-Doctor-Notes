@@ -96,7 +96,7 @@ classify-summarize-doctor-notes/
 **Step 1: Clone the Repository**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/classify-summarize-doctor-notes.git
+git clone https://github.com/Varshitha-2176/classify-summarize-doctor-notes.git
 ```
 
 **Step 2: Navigate to the Project Folder**
@@ -138,7 +138,7 @@ venv\Scripts\activate
 **Step 2: Start the Streamlit Application**
 
 ```bash
-streamlit run app.py
+pythom -m streamlit run app.py
 ```
 
 **Step 3: Open the Application**
@@ -152,20 +152,16 @@ http://localhost:8501
 📸 **Project Screenshots**
 
 **1. Main Application Interface**
-
-(Add your Streamlit homepage screenshot here)
+<img width="1920" height="1080" alt="Screenshot 2026-04-05 220707" src="https://github.com/user-attachments/assets/de243c39-21bb-49e8-aa10-41fd5f773655" />
 
 **2. Doctor Notes Classification**
-
-(Add your classification output screenshot here)
+<img width="1920" height="1080" alt="Screenshot 2026-04-05 220751" src="https://github.com/user-attachments/assets/82349681-2432-475e-8877-31713673f96d" />
 
 **3. Medical Text Summarization**
-
-(Add your summarization output screenshot here)
+<img width="1920" height="1080" alt="Screenshot 2026-04-05 220835" src="https://github.com/user-attachments/assets/d1c96a48-c731-440f-a76d-797063ee9011" />
 
 **4. Final Generated Results**
-
-(Add your final project output screenshot here)
+<img width="1920" height="1080" alt="Screenshot 2026-04-05 220835" src="https://github.com/user-attachments/assets/2f070dd5-a399-402f-ab75-abfc7de4cf1e" />
 
 🔬 **Applications**
 
@@ -186,7 +182,7 @@ http://localhost:8501
 
 👩‍💻 **Developer**
 
-Add your name here.
+Varshitha
 
 **Project:** Mini Project – AI & Machine Learning
 
@@ -195,5 +191,3 @@ Add your name here.
 📄 **License**
 
 This project is developed for educational and academic purposes.
-
-⚠️ **Disclaimer:** This application is intended for educational purposes only. Its outputs should not be used as a substitute for professional medical diagnosis or clinical judgment.
