@@ -152,16 +152,16 @@ http://localhost:8501
 📸 **Project Screenshots**
 
 **1. Main Application Interface**
-[📌 View Main Application Output](<img width="1920" height="1080" alt="Screenshot 2026-04-05 220707" src="https://github.com/user-attachments/assets/de243c39-21bb-49e8-aa10-41fd5f773655" />)
+[🔗](<img width="1920" height="1080" alt="Screenshot 2026-04-05 220707" src="https://github.com/user-attachments/assets/de243c39-21bb-49e8-aa10-41fd5f773655" />)
 
 **2. Doctor Notes Classification**
-<img width="1920" height="1080" alt="Screenshot 2026-04-05 220751" src="https://github.com/user-attachments/assets/82349681-2432-475e-8877-31713673f96d" />
+[🔗](<img width="1920" height="1080" alt="Screenshot 2026-04-05 220751" src="https://github.com/user-attachments/assets/82349681-2432-475e-8877-31713673f96d" />)
 
 **3. Medical Text Summarization**
-<img width="1920" height="1080" alt="Screenshot 2026-04-05 220835" src="https://github.com/user-attachments/assets/d1c96a48-c731-440f-a76d-797063ee9011" />
+[🔗](<img width="1920" height="1080" alt="Screenshot 2026-04-05 220835" src="https://github.com/user-attachments/assets/d1c96a48-c731-440f-a76d-797063ee9011" />)
 
 **4. Final Generated Results**
-<img width="1920" height="1080" alt="Screenshot 2026-04-05 220835" src="https://github.com/user-attachments/assets/2f070dd5-a399-402f-ab75-abfc7de4cf1e" />
+[🔗](<img width="1920" height="1080" alt="Screenshot 2026-04-05 220835" src="https://github.com/user-attachments/assets/2f070dd5-a399-402f-ab75-abfc7de4cf1e" />)
 
 🔬 **Applications**
 
