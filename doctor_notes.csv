@@ -1,0 +1,6 @@
+note,label
+"Patient has fever and cough for 3 days. Prescribed paracetamol.",Prescription
+"Blood pressure is high. Advised lifestyle changes.",Diagnosis
+"Patient complains of headache and nausea.",Symptoms
+"Prescribed antibiotics for 5 days.",Prescription
+"Blood sugar levels are elevated.",Diagnosis

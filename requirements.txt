@@ -1,0 +1,13 @@
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.12.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+numpy>=1.24.0
+streamlit>=1.25.0
+sentencepiece>=0.1.99
+rouge-score>=0.1.2
+nltk>=3.8.1
+joblib>=1.3.0
+accelerate>=0.20.0
+evaluate>=0.4.0
